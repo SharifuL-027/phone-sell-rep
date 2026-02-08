@@ -5,6 +5,7 @@ const loadphone = async() =>{
     phoneCard(phones);
 }
 const phoneCard = (phones)=>{
+    const phonecontainer = document.getElementById('phone-container')
     phones.forEach(phone => {
         const phonec =document.createElement('div')
         phonec.classList =`card bg-base-100 w-96 shadow-sm`
